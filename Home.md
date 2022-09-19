@@ -5,4 +5,4 @@
 ## Features List
 ### Bookings CRUD
 ### Reviews
-## [Redux Store State]
+## [Redux Store State](https://github.com/cici1819/AirBnB-API-project/blob/116a25e7fe76568011ea4579c7154ca55d724a09/Redux%20Store%20Shape.md)

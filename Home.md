@@ -5,4 +5,4 @@
 ## Features List
 ### Bookings CRUD
 ### Reviews
-## Redux Store State
+## [Redux Store State]
